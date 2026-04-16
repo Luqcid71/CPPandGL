@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/benc/Projects/CppandOgl/build",
+  "command": "/usr/bin/c++ -g -o CMakeFiles/CppandOgl.dir/main.cpp.o -c /home/benc/Projects/CppandOgl/main.cpp",
+  "file": "/home/benc/Projects/CppandOgl/main.cpp",
+  "output": "/home/benc/Projects/CppandOgl/build/CMakeFiles/CppandOgl.dir/main.cpp.o"
+}
+]

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="Linux-c++"
+	BuildStamp="20260416-1955-Experimental"
+	Name="Ben"
+	Generator="ctest-4.3.1"
+	CompilerName="/usr/bin/c++"
+	CompilerVersion="15.2.1"
+	OSName="Linux"
+	Hostname="Ben"
+	OSRelease="6.19.12-1-cachyos"
+	OSVersion="#1 SMP PREEMPT_DYNAMIC Sun, 12 Apr 2026 13:50:14 +0000"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="AuthenticAMD"
+	VendorID="Advanced Micro Devices"
+	FamilyID="25"
+	ModelID="80"
+	ModelName="AMD Ryzen 5 5600G with Radeon Graphics"
+	ProcessorCacheSize="512"
+	NumberOfLogicalCPU="12"
+	NumberOfPhysicalCPU="6"
+	TotalVirtualMemory="60156"
+	TotalPhysicalMemory="60157"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="4335.842773"
+	>
+	<Testing>
+		<StartDateTime>Apr 16 15:55 EDT</StartDateTime>
+		<StartTestTime>1776369331</StartTestTime>
+		<TestList/>
+		<EndDateTime>Apr 16 15:55 EDT</EndDateTime>
+		<EndTestTime>1776369331</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

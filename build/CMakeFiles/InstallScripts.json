@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/benc/Projects/CppandOgl/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
